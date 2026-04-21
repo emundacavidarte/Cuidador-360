@@ -29,7 +29,7 @@ export interface UserAttendance {
 }
 
 export const generateMockAttendance = (count: number = 10): UserAttendance[] => {
-  const services: ('SAF' | 'SCD')[] = ['SAF', 'SCD'];
+  const services: ('SAF' | 'SCD')[] = ['SCD'];
   const locations = ['SANAGORAN', 'TAMBO', 'HUANOQUITE', 'PUQUIO', 'SINGA', 'RIPAN', 'YAUYA', 'HUARMACA'];
   
   // Set base date to February of the current year (month index 1)
